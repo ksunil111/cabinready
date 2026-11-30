@@ -151,7 +151,25 @@
     <a class="brand" href="#top"><span class="brand-mark"></span><span>CABINREADY</span><b>Z1</b></a>
     <p>Concept product. No sale or final certification is implied.</p>
     <p>© 2026 CabinReady</p>
+    <button class="vendor-trigger" id="vendor-trigger" type="button">Vendor access</button>
   </footer>
 
+  <div class="vendor-gate" id="vendor-gate" aria-hidden="true">
+    <div class="vendor-gate-backdrop" data-close-gate></div>
+    <section class="vendor-gate-panel" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+      <button class="gate-close" type="button" data-close-gate aria-label="Close">×</button>
+      <p class="eyebrow"><span></span> Demonstration only</p>
+      <h2 id="gate-title">VENDOR ACCESS</h2>
+      <p>This visual password prompt does not protect or unlock documents. The engineering report and RFQ are not hosted on this public site.</p>
+      <form id="vendor-gate-form">
+        <label for="vendor-password">Demo password</label>
+        <input id="vendor-password" name="password" type="password" autocomplete="off" required>
+        <button class="primary" type="submit">Continue <b>→</b></button>
+      </form>
+      <p class="gate-result" id="gate-result" aria-live="polite"></p>
+      <small>Demo gate only. Do not enter sensitive credentials.</small>
+    </section>
+  </div>
+  <script src="gate.js"></script>
 </body>
 </html>

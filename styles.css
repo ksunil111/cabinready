@@ -106,6 +106,19 @@ button,input,select{font:inherit}
 .cta h2{font-size:clamp(55px,8vw,110px);margin:25px auto 45px}
 footer{height:110px;padding:0 4vw;background:#151717;color:white;display:flex;align-items:center;justify-content:space-between;font-size:11px}
 footer p{color:#9da3a2}
+.vendor-trigger{background:none;border:0;color:#8e9694;font:10px "DM Mono",monospace;text-decoration:underline;cursor:pointer;padding:8px}
+.vendor-gate{position:fixed;inset:0;z-index:100;display:none}
+.vendor-gate.open{display:block}
+.vendor-gate-backdrop{position:absolute;inset:0;background:rgba(10,12,12,.78)}
+.vendor-gate-panel{position:absolute;right:0;top:0;height:100%;width:min(440px,100%);background:var(--paper);padding:70px 38px}
+.vendor-gate-panel h2{font-size:38px;letter-spacing:-.05em}
+.vendor-gate-panel p{line-height:1.6}
+.vendor-gate-panel form{display:grid;gap:12px;margin:26px 0}
+.vendor-gate-panel label{font-size:12px;font-weight:800}
+.vendor-gate-panel input{height:48px;padding:0 12px;border:1px solid #999;background:white}
+.vendor-gate-panel small{font-size:10px;color:#666}
+.gate-close{position:absolute;right:20px;top:16px;background:none;border:0;font-size:30px;cursor:pointer}
+.gate-result{font-weight:800;color:#247b35}
 .modal{position:fixed;inset:0;z-index:100;display:none}
 .modal.open{display:block}
 .modal-backdrop{position:absolute;inset:0;background:rgba(10,12,12,.78)}
