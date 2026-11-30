@@ -3,28 +3,43 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#191b1c">
   <title>CabinReady Z1 — Local automotive comfort</title>
   <meta name="description" content="CabinReady Z1 is a 12V automotive microclimate concept for local, measurable comfort.">
+  <meta property="og:title" content="CabinReady Z1 — Local automotive comfort">
+  <meta property="og:description" content="A targeted automotive microclimate concept. Local comfort, measured honestly.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@500&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <nav class="nav">
+  <header class="nav">
     <a class="brand" href="#top" aria-label="CabinReady home">
       <span class="brand-mark"></span>
       <span>CABINREADY</span>
       <b>Z1</b>
     </a>
-    <div class="nav-links">
+    <nav class="nav-links" aria-label="Primary navigation">
       <a href="#product">Product</a>
       <a href="#engineering">Engineering</a>
       <a href="#roadmap">Roadmap</a>
       <a href="#partners">Partners</a>
       <a class="nav-buy" href="#status">Product status <span>01</span></a>
-    </div>
-  </nav>
+    </nav>
+    <button class="mobile-toggle" id="mobile-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation menu">
+      <span></span><span></span>
+    </button>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="#product">Product</a>
+      <a href="#engineering">Engineering</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#partners">Partners</a>
+      <a href="#status">Product status <span>01</span></a>
+    </nav>
+  </header>
 
   <main id="top">
     <section class="hero">
@@ -37,7 +52,7 @@
           <a class="text-link" href="#status">Prototype status <b>↓</b></a>
         </div>
       </div>
-      <div class="hero-visual" aria-label="CabinReady Z1 product concept">
+      <div class="hero-visual" role="img" aria-label="Illustrative CabinReady Z1 product concept; not a photograph of a manufactured product">
         <div class="orbit orbit-one"></div>
         <div class="orbit orbit-two"></div>
         <div class="product-render">

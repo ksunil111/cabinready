@@ -1,5 +1,22 @@
 const gate = document.querySelector('#vendor-gate');
 const result = document.querySelector('#gate-result');
+const mobileToggle = document.querySelector('#mobile-toggle');
+const mobileNav = document.querySelector('#mobile-nav');
+
+mobileToggle.addEventListener('click', () => {
+  const isOpen = mobileToggle.getAttribute('aria-expanded') === 'true';
+  mobileToggle.setAttribute('aria-expanded', String(!isOpen));
+  mobileToggle.setAttribute('aria-label', isOpen ? 'Open navigation menu' : 'Close navigation menu');
+  mobileNav.hidden = isOpen;
+});
+
+mobileNav.querySelectorAll('a').forEach((link) => {
+  link.addEventListener('click', () => {
+    mobileNav.hidden = true;
+    mobileToggle.setAttribute('aria-expanded', 'false');
+    mobileToggle.setAttribute('aria-label', 'Open navigation menu');
+  });
+});
 
 document.querySelector('#vendor-trigger').addEventListener('click', () => {
   gate.classList.add('open');
